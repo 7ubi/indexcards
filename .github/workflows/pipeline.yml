@@ -100,8 +100,8 @@ jobs:
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
         run: |
-          docker-compose down
-          docker-compose up --build -d
+          docker compose down
+          docker compose up --build -d
       - name: Wait for healthy containers
         run: |
           # Fails the deployment if a container does not become healthy within 5 minutes.
